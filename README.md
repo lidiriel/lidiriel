@@ -1,4 +1,4 @@
-### Hi I'm Ludovic 👋
+### Hi I'm Ludovic 👋
 
 Instrumentation and scientific software engineer (C++, Python, Linux, embedded systems).
 20+ years building data-acquisition, control and analysis systems for research labs
