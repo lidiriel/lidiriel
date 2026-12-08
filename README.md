@@ -11,6 +11,8 @@ My professional code is not public. The projects here are personal work:
   student write on a computer. About 27% fewer keystrokes.
 - 📄 **[inkpage](https://github.com/lidiriel/inkpage)**: a simple PDF editor for Linux
   (C++, Qt 6), a lighter fork of PDF4QT for filling in school worksheets.
-- 💡 A light show for a musician friend, driving an old pharmacy cross sign.
+- 💡 **[pharma-main-unit](https://github.com/lidiriel/pharma-main-unit)**: a music-synchronized
+  light show on an old pharmacy cross sign (Raspberry Pi, Python, real-time beat detection,
+  Arduino light unit).
 
 📫 ludovic /AT/ scilink /DOT/ net · [LinkedIn](https://www.linkedin.com/in/ludovic-l%C3%A9au-mercier-bb927292)
